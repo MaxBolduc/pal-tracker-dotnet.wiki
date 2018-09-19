@@ -10,3 +10,5 @@ Supplemental readings to the course :
 * http://www.appcontinuum.io/
 * https://fsharpforfunandprofit.com/rop/
 
+* https://docs.microsoft.com/en-us/aspnet/core/mvc/views/tag-helpers/intro?view=aspnetcore-2.1
+
