@@ -12,3 +12,6 @@ Supplemental readings to the course :
 
 * https://docs.microsoft.com/en-us/aspnet/core/mvc/views/tag-helpers/intro?view=aspnetcore-2.1
 
+Setup Eureka in PCF :
+https://blog.novatec-gmbh.de/service-discovery-eureka-cloud-foundry/
+
